@@ -1,0 +1,39 @@
+# Maven target directory
+/target/
+
+# Maven build artifacts
+*.jar
+*.war
+*.ear
+
+# IDE specific files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Test reports
+/test-output/
+
+# Backup files
+*.swp
+*.swo
+*~
